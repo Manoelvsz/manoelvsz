@@ -1,16 +1,28 @@
-<h1 align="center">Oi, eu sou mdsma</h1>
+<h1 align="center">Manoel Souza</h1>
 
-<h3 align="center">Desenvolvedor Full-Stack | Mobile | Engenharia de Software</h3>
+<h3 align="center">Engenharia de Software | Full-Stack | Mobile</h3>
+
+<p align="center">
+  <a href="mailto:manoelvsdz@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/Manoelvsz">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/manoelvsz/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
 ## Sobre mim
 
-Sou estudante de Engenharia de Software, atualmente no 5o semestre na Universidade Catolica do Salvador, com experiencia pratica no desenvolvimento de aplicacoes full-stack.
+Estudante de Engenharia de Software no 5o semestre na Universidade Catolica do Salvador, com experiencia pratica no desenvolvimento de aplicacoes full-stack.
 
 Desenvolvi um projeto real de aplicacao mobile multiplataforma com backend robusto, aplicando arquitetura modular, autenticacao segura, autorizacao baseada em papeis e boas praticas de engenharia de software.
 
-Tenho um perfil comunicativo, colaborativo e em constante evolucao tecnica, buscando agregar valor atraves de solucoes de software bem arquitetadas.
+Tenho perfil comunicativo, colaborativo e em constante evolucao tecnica, buscando agregar valor atraves de solucoes de software bem arquitetadas.
 
 ---
 
@@ -21,89 +33,62 @@ Bacharelado em Engenharia de Software - 5o semestre, em andamento.
 
 ---
 
-## Experiencia
+## Projeto em destaque
 
-### Desenvolvedor Full-Stack - Projeto Pessoal: PIBB G12 App
+### PIBB G12 App
 
-**2025 - 2026**
+Aplicacao mobile multiplataforma de gestao eclesiastica, desenvolvida de forma individual e independente, com arquitetura completa de backend e frontend.
 
-Projeto autoral de aplicacao mobile de gestao eclesiastica, desenvolvido de forma individual e independente, com arquitetura completa de backend e frontend.
+**Backend - API REST**
 
-#### Backend - API REST
-
-- Arquitetura e desenvolvimento completo de API REST com NestJS e TypeScript.
-- Estrutura modular com mais de 12 modulos, incluindo Auth, Users, Roles, Admin, Cells, Posts e Neighborhoods.
-- Modelagem e gerenciamento de banco de dados PostgreSQL com Prisma ORM.
-- Criacao de migrations, seeds e indices otimizados.
-- Autenticacao stateless com JWT e Passport.js.
-- Hashing seguro de senhas com bcrypt.
-- Sistema de autorizacao RBAC com 6 niveis hierarquicos: Admin, Pastor, Supervisor, Lider, Membro e Visitante.
-- Uso de Guards e Decorators customizados para controle de permissao.
-- Validacao de dados com class-validator e transformacao com class-transformer usando o padrao DTO.
+- API REST com NestJS e TypeScript em arquitetura modular.
+- Mais de 12 modulos, incluindo Auth, Users, Roles, Admin, Cells, Posts e Neighborhoods.
+- Banco PostgreSQL com Prisma ORM, migrations, seeds e indices otimizados.
+- Autenticacao stateless com JWT, Passport.js e hashing seguro via bcrypt.
+- Autorizacao RBAC com 6 niveis hierarquicos: Admin, Pastor, Supervisor, Lider, Membro e Visitante.
+- Guards e Decorators customizados para controle de permissao.
+- Validacao com class-validator e transformacao com class-transformer usando DTOs.
 - Deploy em producao na Railway com banco PostgreSQL hospedado no Supabase e Row-Level Security.
 
-#### Frontend - Mobile Multiplataforma
+**Frontend - Mobile multiplataforma**
 
-- Desenvolvimento mobile com React Native, Expo e TypeScript.
-- Suporte para Android, iOS e Web.
-- Navegacao com Expo Router, file-based routing e React Navigation.
+- React Native, Expo e TypeScript com suporte a Android, iOS e Web.
+- Expo Router, file-based routing e React Navigation.
 - Gerenciamento de estado com React Context API e custom hooks.
-- Integracao com mapas interativos usando React Native Maps.
-- Geolocalizacao com expo-location para mapeamento de celulas por bairro.
+- Mapas interativos com React Native Maps e geolocalizacao com expo-location.
 - Consumo de API REST via Axios com interceptors e injecao automatica de Bearer Token.
 - Persistencia local com AsyncStorage e cache client-side.
 
 ---
 
-## Tecnologias e ferramentas
+## Tecnologias
 
-### Linguagens
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="SQL e PostgreSQL" />
-</p>
-
-### Backend
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="40" height="40" alt="NestJS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="40" height="40" alt="Spring Boot" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" width="40" height="40" alt="Prisma ORM" />
-</p>
-
-### Mobile e Frontend
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React e React Native" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/expo/expo-original.svg" width="40" height="40" alt="Expo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/axios/axios-plain.svg" width="40" height="40" alt="Axios" />
-</p>
-
-### Banco, cloud e ferramentas
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="40" height="40" alt="Supabase" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/railway/railway-original.svg" width="40" height="40" alt="Railway" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub" />
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="42" height="42" alt="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" height="42" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="42" height="42" alt="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="42" height="42" alt="React Native" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/expo/expo-original.svg" width="42" height="42" alt="Expo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="42" height="42" alt="NestJS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" width="42" height="42" alt="Prisma ORM" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="42" height="42" alt="Supabase" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" height="42" alt="Git" />
 </p>
 
 ---
 
-## Principais competencias
+## Competencias
 
 - Desenvolvimento full-stack com TypeScript, JavaScript, Node.js, NestJS, React Native e Expo.
-- Desenvolvimento backend com APIs REST, JWT, RBAC, DTO Pattern e Dependency Injection.
-- Desenvolvimento Java com Spring Boot.
-- Banco de dados relacional com PostgreSQL, Prisma ORM e Supabase.
-- Arquitetura modular, autenticacao, autorizacao, migrations, seeds e deploy em producao.
+- APIs REST, JWT, RBAC, DTO Pattern, Dependency Injection, Guards e Decorators.
+- Banco de dados relacional com PostgreSQL, Prisma ORM, Supabase, migrations e seeds.
+- Arquitetura modular, autenticacao, autorizacao, cache client-side e deploy em producao.
+- Java, SQL, HTML5, CSS3 e Python basico.
 
 ---
 
@@ -115,25 +100,22 @@ Projeto autoral de aplicacao mobile de gestao eclesiastica, desenvolvido de form
 
 ---
 
-## Contato
-
-<p align="left">
-  <a href="mailto:manoelvsdz@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/manoelvsz/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/mdsma">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
----
-
-## Estatisticas do GitHub
+## GitHub Profile Summary
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mdsma&show_icons=true&theme=github_dark&hide_border=true" alt="Estatisticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdsma&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Manoelvsz&theme=github_dark" alt="Resumo do perfil GitHub" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Manoelvsz&theme=github_dark" alt="Repositorios por linguagem" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Manoelvsz&theme=github_dark" alt="Linguagens mais usadas em commits" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Manoelvsz&theme=github_dark" alt="Estatisticas do GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Manoelvsz&theme=github_dark&utcOffset=-3" alt="Horario mais produtivo" />
+</p>
+
+<p align="center">
+  <sub>Cards gerados por <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">github-profile-summary-cards</a>.</sub>
 </p>
