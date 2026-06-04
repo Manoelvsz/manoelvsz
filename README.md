@@ -39,7 +39,7 @@ Tenho experiencia pratica construindo aplicacoes com backend estruturado, autent
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" height="42" alt="Git" />
 </p>
 
-**Tambem tenho contato com:** Java, SQL, HTML5, CSS3 e Python basico.
+**Tambem tenho contato com:** Java, SQL, HTML5, CSS3 e Python.
 
 ---
 
@@ -49,16 +49,6 @@ Tenho experiencia pratica construindo aplicacoes com backend estruturado, autent
 - APIs REST com NestJS, Node.js, TypeScript, JWT e RBAC.
 - Modelagem de dados com PostgreSQL, Prisma ORM, migrations e seeds.
 - Integracoes com Axios, AsyncStorage, mapas, geolocalizacao e deploy em Railway/Supabase.
-
----
-
-## Qualidades
-
-- Comunicativo e colaborativo.
-- Organizado na estrutura de codigo e na separacao de responsabilidades.
-- Atento a autenticacao, autorizacao e boas praticas de engenharia.
-- Em evolucao constante, com foco em aprender construindo projetos reais.
-- Perfil full-stack, conectando backend, banco de dados e experiencia mobile.
 
 ---
 
